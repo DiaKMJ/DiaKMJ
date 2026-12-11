@@ -6,6 +6,8 @@
 
 AI-Native Business Intelligence student (Fall 2026 – Spring 2027) focused on leveraging AI tools to transform complex operational data into reliable reporting and clear, actionable business decisions. 
 
+Currently pursuing the Microsoft Power BI Data Analyst Associate (PL-300) and Google AI Professional certifications, with completion slated for early 2027.
+
 ## **Tools \& Focus Areas**
 
 ***Data Analysis \& Visualization:*** Building interactive dashboards and tracking key metrics using Power BI and Excel (PivotTables, XLOOKUP, Power Query).
