@@ -1,22 +1,24 @@
-### **Diamond Johnson — Business Intelligence Analyst Student**
+# **Diamond Johnson — Business Intelligence/ Data Analytics Student**
 
 
 
-##### **ABOUT**
+## **ABOUT**
 
-AI-Native Business Intelligence student (Fall 2026 – Spring 2027) focused on leveraging AI tools to transform complex operational data into reliable reporting and clear, actionable business decisions.
+AI-Native Business Intelligence student (Fall 2026 – Spring 2027) focused on leveraging AI tools to transform complex operational data into reliable reporting and clear, actionable business decisions. 
 
-##### **Tools \& Focus Areas**
+## **Tools \& Focus Areas**
 
-Reporting: Power BI, Tableau, Excel
+***Data Analysis \& Visualization:*** Building interactive dashboards and tracking key metrics using Power BI and Excel (PivotTables, XLOOKUP, Power Query).
 
-Data \& Modeling: SQL, data preparation, KPI design
 
-Domains: Revenue operations, forecasting, retention
 
-##### **Selected Projects**
+***Querying \& Data Manipulation:*** Extracting, cleaning, and analyzing relational datasets with SQL and Python (pandas).
 
-1\. Executive KPI Tracker — Monthly margin and variance reporting.
 
-2\. Customer Retention Analysis — Cohort trends and churn drivers.
+
+***Problem-Solving:*** Translating raw, messy data into clear, actionable insights to support business decisions.
+
+
+
+***Continuous Learning:*** Currently sharpening my end-to-end analytics workflow through hands-on projects and real-world datasets.
 
