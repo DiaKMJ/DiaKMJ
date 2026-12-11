@@ -1,8 +1,12 @@
-\# Diamond Johnson — Business Intelligence Analyst
+\# **Diamond Johnson — Business Intelligence Analyst**
 
-Focused on turning operational data into reliable reporting and clear decisions.
 
-\## Tools \& Focus Areas
+
+**ABOUT**
+
+AI Native Business Intelligence student. Focused on turning operational data into reliable reporting and clear decisions.
+
+\## **Tools \& Focus Areas**
 
 \- \*\*Reporting:\*\* Power BI, Tableau, Excel
 
@@ -10,7 +14,7 @@ Focused on turning operational data into reliable reporting and clear decisions.
 
 \- \*\*Domains:\*\* Revenue operations, forecasting, retention
 
-\## Selected Projects
+\## **Selected Projects**
 
 1\. \*\*Executive KPI Tracker\*\* — Monthly margin and variance reporting.
 
