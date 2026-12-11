@@ -12,7 +12,7 @@ AI-Native Business Intelligence student (Fall 2026 – Spring 2027) focused on l
 
 
 
-***Querying \& Data Manipulation:*** Extracting, cleaning, and analyzing relational datasets with SQL and Python (pandas).
+***Querying \& Data Manipulation:*** Extracting, cleaning, and analyzing relational datasets with SQL and Python.
 
 
 
@@ -21,4 +21,18 @@ AI-Native Business Intelligence student (Fall 2026 – Spring 2027) focused on l
 
 
 ***Continuous Learning:*** Currently sharpening my end-to-end analytics workflow through hands-on projects and real-world datasets.
+
+## **Certifications**
+
+**Power BI Data Analyst Associate (PL-300)** - Microsoft, \[expected March 2027]
+
+**Google AI Professional Certificate** - Google (via Coursera), \[expected January 2027]
+
+**Draft, Analyze, and Present With Microsoft Copilot** - Microsoft, \[December 2026]
+
+**Python Essentials 1** - Cisco Networking Academy, \[September 2026]
+
+
+
+
 
